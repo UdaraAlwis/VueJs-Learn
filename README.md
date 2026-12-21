@@ -1,199 +1,40 @@
-# VueJs-Learn
-VueJs-Learn
+# Vue.js Learning Journey
 
+This repository follows my journey from learning the basics of Vue.js independently to completing paid certification training and passing the Vue.js Developer Level I exam.
 
-Vue.js Tutorial: Beginner to Front-End Developer
+## Certification
 
-https://www.youtube.com/watch?v=1GNsWa_EZdw
+**Vue.js Developer Level I** - achieved **December 30, 2024**.
 
-https://github.com/tutsplus/vuejs-tutorial-beginner-to-front-end-developer/tree/main
+The certificate was produced by Certificates.dev, powered by Vue School in partnership with Vue.js. The program was developed in collaboration with the Vue.js team.
 
+- [Verify the certificate](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb)
+- [Certification program](https://certificates.dev/vuejs/)
+- [Certification study notes and exercise index](./vue-course-homework/README.md)
 
-### Loops
+[![Vue.js Developer Level I certificate](./vue-course-homework/Vue%20JS%20Developer%20Certification%20-%20Udara%20Alwis.png)](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb)
 
-```html
-<li v-for="link in links" class="nav-item">
-    <a class="nav-link"  aria-current="page" :href="#">{{ links[0] }}</a>
-</li>
-```
+## Learning path
 
-### Binding Data
+1. **Independent study** - [Vue fundamentals and original tutorial notes](./vue-basics.md), with a [CDN-based example](./vue-project-1/index.html) and a [Vue CLI single-page app](./vue-start-spa/README.md).
+2. **Paid certification preparation** - [study notes and 19 practice projects](./vue-course-homework/README.md), preserved in their original day-by-day folders.
+3. **Certification** - passed the Vue.js Developer Level I exam in 2024.
 
-```html
-v-bind:href="{{ link.href }}"
--- shorten
-:href="link.href"
--- with string interpolation
-:title="`This link goes to the ${link.text}`" 
-```
+| Location | Contents |
+| --- | --- |
+| [Vue fundamentals](./vue-basics.md) | Notes, examples, and links to the original tutorials |
+| [vue-project-1](./vue-project-1/) | First Vue app, using Vue and Bootstrap from CDNs |
+| [vue-start-spa](./vue-start-spa/) | Vue 3 single-page app created with Vue CLI |
+| [vue-course-homework](./vue-course-homework/) | Certificate, study guide, and standalone training exercises |
 
-### Events
+The exercises are snapshots of practice work, not a claim that every challenge is complete or that these files cover the entire exam syllabus. Existing project paths have been retained so their individual instructions and links continue to work.
 
-```html
--- instead of onclick
-v-on:click="activePage = index"
--- shorten
-@click="activePage = index"
--- prevent naviaation
-@click.prevent="activePage = index"
-```
+Some exercise folders contain training-provider material. Check the provider's terms and your permission to share those files before publishing or redistributing this repository.
 
-### Binding Css Classes
+## Getting started
 
-```html
--- assigning active class
-<a 
-    class="nav-link" 
-    :class="{active: activePage == index}"
-/>
+- The CDN example can be opened in a browser with an internet connection.
+- For the Vue CLI app, follow its [setup instructions](./vue-start-spa/README.md).
+- Each certification exercise is a separate project. See the [exercise index and running instructions](./vue-course-homework/README.md#running-an-exercise).
 
--- with conditions
-<nav 
-    :class="{'navbar-light bg-light': !useDarkNavbar, 'navbar-dark bg-dark': useDarkNavbar}" 
-/>
-```
-
-### Computed Properties
-```html
--- define it in computed section
-computed: {
-    navbarClasses() {
-        return {
-            'navbar-dark': this.useDarkNavBar,
-            'bg-dark': this.useDarkNavBar,
-            'navbar-light': !this.useDarkNavBar,
-            'bg-light': !this.pageTitle
-        }
-    }
-},
-
--- access it from navbar 
-<nav 
-    :class="navbarClasses" 
-/>
-```
-
-### Binding Css Classes II
-
-```html
--- with ternary conditions and multiple css
-<nav 
-:class="[useDarkNavBar ? 'bg-dark' : 'bg-light', 'navbar', 'navbar-expand-lg']">
-```
-
-### Functions
-
-```html
-methods: {
-    changeTheme() {
-        let theme = 'light';
-
-        if (this.theme == 'light') {
-            theme = 'dark';
-        }
-
-        this.theme = theme;
-    }
-}
-```
-
-### Components
-
-```html
--- Register the component
-app.component('page-viewer', {
-    props: ['pageTitle', 'pageContent'],
-    template: `
-        <div class="container">
-            <h1>{{ pageTitle }}</h1>
-            <p>{{ pageContent }}</p>
-        </div>
-        `
-});
-
--- Consume the component   
-<page-viewer 
-    :page-title="pages[activePage].pageTitle" 
-    :page-content="pages[activePage].content">
-</page-viewer>
-```
-
-
-### Data flow  
-
-```html
--- Execute function from Child level
-<a ...
- @click.prevent="navLinkClick(index)"></a>
-
--- Consume the event from Parent level 
-<navbar ...
-:nav-link-click="(index) => activePage = index">
-</navbar>
-```
-
-### Vue CLI
-```
--- Create new project
-vue create vue-start-spa
-
--- Install bootstrap
-npm install bootstrap --save
-
--- Import in main.js
-import '../node_modules/bootstrap/dist/css/bootstrap.css';
-```
-
-### Css scoped
-```html
--- Scope css to the current component only
-<style scoped>
-.emphasize{
-    text-decoration: underline !important;
-}
-</style>
-...
-<h1 class="emphasize">{{ page.pageTitle }}</h1>
-```
-
-### Show or Render upon condition
-```html
--- will be rendered if true
-    <page-viewer 
-        v-if="pages.length > 0"
-        :page="pages[activePage]"></page-viewer>
-  
--- will be rendered regardless but shown if true
-    <page-viewer 
-        v-show="pages.length > 0"
-        :page="pages[activePage]"></page-viewer>
-```
-
-## Define descriptor for a prop
-```js
---  with default fallback value
-<script>
-export default {
-    props: {
-        page : {
-            type: Object,
-            default(rawProps) {
-                return {
-                    pageTitle: '',
-                    content: ''
-                }
-            }
-        }
-    }
-    ...
-}
-```
-
-
-
-
-Vue JS Crash Course
-
-https://www.youtube.com/watch?v=qZXt1Aom3Cs
-
-
+For new Vue projects, the Vue team recommends the Vite-based [`create-vue`](https://vuejs.org/guide/scaling-up/tooling.html#project-scaffolding); Vue CLI is in maintenance mode. The older project is retained as part of the learning history.
