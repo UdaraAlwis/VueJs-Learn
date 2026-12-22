@@ -131,7 +131,9 @@ npm run dev
 
 Use the local Vite URL printed in the terminal. The project scripts also provide `npm run build` and `npm run test:unit`; Vitest may run in watch mode, so use `npm run test:unit -- --run` for a single run. The rating input challenge does not currently have a checked-in test file. The `lint` script uses `--fix` and can modify files.
 
-Dependencies and Node requirements vary by project and have changed since the original course. Check the chosen project's `package.json`, lockfile, and installed tool requirements; its declared `engines` field alone may not reflect newer Vite or Vitest requirements. Each exercise is a separate installation. The files are learning snapshots and may include unfinished or intentionally broken challenges; passing the certification does not imply every local project builds or every test passes.
+Dependencies and Node requirements have changed since the original course. The exercises declare Node.js 22.12 or later within the 22.x series, 24.x, or 26 and later; check the chosen project's `package.json` and lockfile. Each exercise is a separate installation. The files are learning snapshots and may include unfinished or intentionally broken challenges; passing the certification does not imply every local project builds or every test passes.
+
+As of December 21, 2026, the exercise lockfiles have been updated and all projects build, but some existing test suites are empty, incomplete, or failing. Dependency audits still report vulnerabilities, including high-severity findings in the rating input challenge's Vue Devtools dependencies. The separate Vue CLI app also retains high and critical findings in its legacy toolchain. Review current audit results before running or reusing these projects; dependency updates alone do not guarantee they are safe.
 
 ## Sources and further reading
 
