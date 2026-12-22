@@ -4,22 +4,22 @@
 
 ## Certification journey
 
-- **Credential:** Vue.js Developer Level I
-- **Achieved:** December 30, 2024
-- **Preparation:** Paid certification training, alongside independent Vue study and the exercises indexed below.
-- **Evidence:** [Certificate image](./Vue%20JS%20Developer%20Certification%20-%20Udara%20Alwis.png) and [online verification](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb).
+I began by studying Vue.js on my own, then enrolled in paid certification training and practiced with the exercises I saved in this repository. I sat for the exam and earned my **Vue.js Developer Level I** certificate on **December 30, 2024**.
 
-The certificate names Certificates.dev, Vue School, and Vue.js. Vue School's [program announcement](https://vueschool.io/articles/news/the-official-vue-js-certification-program-is-announced/) describes the partnership with the Vue.js organization; the [certification page](https://certificates.dev/vuejs/) describes collaboration with the Vue core team and review by Evan You.
+- [View my certificate](./Vue%20JS%20Developer%20Certification%20-%20Udara%20Alwis.png)
+- [Verify my certificate online](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb)
+
+My certificate names Certificates.dev, Vue School, and Vue.js. Vue School's [program announcement](https://vueschool.io/articles/news/the-official-vue-js-certification-program-is-announced/) describes the partnership with the Vue.js organization; the [certification page](https://certificates.dev/vuejs/) describes collaboration with the Vue core team and review by Evan You.
 
 ### About preparation and the exam
 
 The provider describes an official preparation guide, optional paid self-study training, and optional live bootcamps. Its [2024 preparation overview](https://certificates.dev/blog/what-does-it-take-to-pass-the-certification) describes practice quizzes, locally downloadable coding challenges, and a shorter trial exam. The certification page describes an online, proctored exam combining multiple-choice questions and practical coding exercises. Check the provider for current terms, availability, and exam details: today's offerings may differ from those in 2024.
 
-The folders below use the original **Day 1-3** names; they are an organization of the saved work, not proof of attendance at a particular live bootcamp. The exercise metadata identifies material from chapters 1, 2, 3 and 5, plus one unnumbered challenge. No chapter 4 exercise is identified in this checkout. These notes are an independent review, not the official syllabus, exam questions, or a record of every lesson taken.
+I kept my saved exercises under their original **Day 1-3** folder names. Their metadata identifies material from chapters 1, 2, 3 and 5, plus one unnumbered challenge; I do not have a chapter 4 exercise identified here. These are my study notes and saved practice projects, not the official syllabus or exam questions.
 
 ## Study notes
 
-The topics below connect the projects to the Vue documentation. The [independent-study notes](../vue-basics.md) contain additional examples and the original tutorial links.
+I organized the topics below around my projects and linked them to the Vue documentation. My [independent-study notes](../vue-basics.md) contain additional examples and the original tutorial links.
 
 ### 1. Vue.js essentials
 
@@ -42,7 +42,7 @@ The topics below connect the projects to the Vue documentation. The [independent
 - [Event handling](https://vuejs.org/guide/essentials/event-handling.html) uses `@` as shorthand for `v-on`; modifiers such as `.prevent` describe common event behavior.
 - [Form bindings](https://vuejs.org/guide/essentials/forms.html) use `v-model` to synchronize inputs and state. Select input types and modifiers deliberately.
 
-**Practice:** Day 1 movie and rating exercises; Day 2 movie form and polish exercises.
+**My practice:** Day 1 movie and rating exercises; Day 2 movie form and polish exercises.
 
 ### 2. Vue.js components
 
@@ -54,7 +54,7 @@ The topics below connect the projects to the Vue documentation. The [independent
 - A component's [`v-model`](https://vuejs.org/guide/components/v-model.html) connects a value prop and update event; understand the `modelValue` / `update:modelValue` convention as well as `defineModel`.
 - [Slots](https://vuejs.org/guide/components/slots.html) let a parent supply reusable content. [Scoped CSS](https://vuejs.org/api/sfc-css-features.html#scoped-css) limits selectors to a component's rendered elements.
 
-**Practice:** Day 2 component extraction, form extraction, and reusable modal exercises; the Day 3 rating input challenge.
+**My practice:** Day 2 component extraction, form extraction, and reusable modal exercises; the Day 3 rating input challenge.
 
 ### 3. Intermediate Vue.js
 
@@ -70,7 +70,7 @@ The topics below connect the projects to the Vue documentation. The [independent
 - [`<Transition>`](https://vuejs.org/guide/built-ins/transition.html) applies enter and leave behavior around a single element or component. Test both directions and the associated CSS.
 - Use [Vue Devtools](https://vuejs.org/guide/scaling-up/tooling.html#browser-devtools), browser developer tools, and the project's tests to inspect state and reproduce issues. A saved bug exercise may intentionally contain broken or incomplete code.
 
-**Practice:** Day 3 focus, modal transition, custom directive, and debugging exercises.
+**My practice:** Day 3 focus, modal transition, custom directive, and debugging exercises.
 
 ### 4. Applying the concepts
 
@@ -79,11 +79,11 @@ The topics below connect the projects to the Vue documentation. The [independent
 - For debugging, reproduce the observed behavior, inspect reactive state and events, make a focused change, and rerun the available checks.
 - [Vue's testing guide](https://vuejs.org/guide/scaling-up/testing.html) explains the roles of unit, component, and end-to-end tests.
 
-**Practice:** Day 3 quiz, countdown, tic-tac-toe, rating input, and bug-fix exercises.
+**My practice:** Day 3 quiz, countdown, tic-tac-toe, rating input, and bug-fix exercises.
 
 ## Exercise index
 
-Each folder is an independent project with its own README, checklist, package manifest, and lockfile. Chapter labels below come from the saved exercise metadata, not from an inferred complete curriculum. Status is deliberately not inferred from the presence of files or checklists.
+I kept each exercise as an independent project with its own README, checklist, package manifest, and lockfile. The chapter labels below come from the saved exercise metadata; the presence of a folder or checklist does not necessarily mean I completed that exercise.
 
 ### Day 1
 

@@ -1,40 +1,59 @@
 # Vue.js Learning Journey
 
-This repository follows my journey from learning the basics of Vue.js independently to completing paid certification training and passing the Vue.js Developer Level I exam.
+I started learning Vue.js on my own using tutorials and small projects. After building up my understanding of the basics, I enrolled in paid Vue School certification training, practiced with the course exercises, and sat for the certification exam.
 
-## Certification
+This repository is my record of that learning journey, from my first Vue projects to the certificate I achieved.
 
-**Vue.js Developer Level I** - achieved **December 30, 2024**.
+## Certificate Achieved
 
-The certificate was produced by Certificates.dev, powered by Vue School in partnership with Vue.js. The program was developed in collaboration with the Vue.js team.
+### Vue.js Developer Level I
 
-- [Verify the certificate](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb)
-- [Certification program](https://certificates.dev/vuejs/)
-- [Certification study notes and exercise index](./vue-course-homework/README.md)
+I passed the Vue.js Developer Level I exam and earned my certificate on **December 30, 2024**.
 
-[![Vue.js Developer Level I certificate](./vue-course-homework/Vue%20JS%20Developer%20Certification%20-%20Udara%20Alwis.png)](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb)
+- **Status:** Achieved
+- **Earned:** December 30, 2024
 
-## Learning path
+[Verify my certificate](https://certificates.dev/vuejs/certificates/9dd9e1d1-bd42-4abb-888d-6cdea95af6bb) | [Certification program](https://certificates.dev/vuejs/) | [My study notes and exercises](./vue-course-homework/README.md)
 
-1. **Independent study** - [Vue fundamentals and original tutorial notes](./vue-basics.md), with a [CDN-based example](./vue-project-1/index.html) and a [Vue CLI single-page app](./vue-start-spa/README.md).
-2. **Paid certification preparation** - [study notes and 19 practice projects](./vue-course-homework/README.md), preserved in their original day-by-day folders.
-3. **Certification** - passed the Vue.js Developer Level I exam in 2024.
+<p align="left"><a href="./vue-course-homework/Vue%20JS%20Developer%20Certification%20-%20Udara%20Alwis.png"><img src="./vue-course-homework/Vue%20JS%20Developer%20Certification%20-%20Udara%20Alwis.png" alt="Vue.js Developer Level I certificate awarded to Udara Alwis on December 30, 2024" width="520"></a></p>
 
-| Location | Contents |
+My certificate was produced by Certificates.dev, powered by Vue School in partnership with Vue.js.
+
+## My Learning Journey
+
+### 1. Learning Vue.js on my own
+
+I began with tutorials and kept [notes on Vue fundamentals](./vue-basics.md) as I learned about templates, events, components, and data binding. I built a [simple CDN-based Vue app](./vue-project-1/index.html) and a [Vue CLI single-page app](./vue-start-spa/README.md) to practice what I was learning.
+
+### 2. Preparing for the certification
+
+I enrolled in paid certification training and used the course exercises to practice Vue.js concepts. I kept the 19 projects I saved in their original Day 1, Day 2, and Day 3 folders. My [certification study notes and exercise index](./vue-course-homework/README.md) bring them together with links to the Vue documentation.
+
+### 3. Taking the exam
+
+After preparing, I sat for the exam and achieved the **Vue.js Developer Level I** certification. The [official program page](https://certificates.dev/vuejs/) has current information about the certification and preparation options.
+
+## What's in this repository
+
+| Location | What I kept here |
 | --- | --- |
-| [Vue fundamentals](./vue-basics.md) | Notes, examples, and links to the original tutorials |
-| [vue-project-1](./vue-project-1/) | First Vue app, using Vue and Bootstrap from CDNs |
-| [vue-start-spa](./vue-start-spa/) | Vue 3 single-page app created with Vue CLI |
-| [vue-course-homework](./vue-course-homework/) | Certificate, study guide, and standalone training exercises |
+| [Vue fundamentals](./vue-basics.md) | My early notes, examples, and tutorial links |
+| [vue-project-1](./vue-project-1/) | My first Vue app, using Vue and Bootstrap from CDNs |
+| [vue-start-spa](./vue-start-spa/) | My Vue 3 single-page app created with Vue CLI |
+| [vue-course-homework](./vue-course-homework/) | My certificate, study notes, and training exercises |
 
-The exercises are snapshots of practice work, not a claim that every challenge is complete or that these files cover the entire exam syllabus. Existing project paths have been retained so their individual instructions and links continue to work.
+I kept the exercise folders as snapshots of my practice, so not every challenge is necessarily complete and they do not represent the entire exam syllabus.
 
-Some exercise folders contain training-provider material. Check the provider's terms and your permission to share those files before publishing or redistributing this repository.
+Some folders contain training-provider material. Please check the provider's terms and your permission before sharing or redistributing those files.
 
-## Getting started
+## Running the Projects
 
-- The CDN example can be opened in a browser with an internet connection.
-- For the Vue CLI app, follow its [setup instructions](./vue-start-spa/README.md).
-- Each certification exercise is a separate project. See the [exercise index and running instructions](./vue-course-homework/README.md#running-an-exercise).
+- To run my CDN example, open it in a browser with an internet connection.
+- For my Vue CLI app, see the [setup instructions](./vue-start-spa/README.md).
+- Each certification exercise is a separate project. I have included [running instructions](./vue-course-homework/README.md#running-an-exercise) with the exercise index.
 
-For new Vue projects, the Vue team recommends the Vite-based [`create-vue`](https://vuejs.org/guide/scaling-up/tooling.html#project-scaffolding); Vue CLI is in maintenance mode. The older project is retained as part of the learning history.
+I have kept the older Vue CLI app as part of my learning history. Vue CLI is now in maintenance mode, and the Vue team recommends the Vite-based [`create-vue`](https://vuejs.org/guide/scaling-up/tooling.html#project-scaffolding) for new projects.
+
+That's my Vue.js learning journey so far. Good luck with your own learning and certification!
+
+- Udara Alwis
